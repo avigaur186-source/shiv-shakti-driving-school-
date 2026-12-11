@@ -14,7 +14,7 @@ export const courses: Course[] = [
     price: 4500,
     unit: "course",
     description:
-      "10 days of daily car driving lessons in a dual-control sedan, covering reverse, parking and real Jodhpur traffic, with learner's licence help.",
+      "Ten days of daily car driving classes in Jodhpur in a dual-control sedan — reverse, parking and real Jodhpur traffic, with learner's licence help.",
     points: [
       "10 days · 45 minutes daily",
       "Dual-control sedan",
@@ -27,7 +27,7 @@ export const courses: Course[] = [
     price: 2000,
     unit: "course",
     description:
-      "Scooter or motorcycle training over 7 days, covering balance, road rules and helmet safety.",
+      "Scooty or motorcycle training in Jodhpur over 7 days, covering balance, road rules and helmet safety for city riding.",
     points: [
       "Scooter or motorcycle",
       "7 days · 40 minutes daily",
@@ -40,7 +40,7 @@ export const courses: Course[] = [
     price: 2500,
     unit: "course",
     description:
-      "Five days of fine-tuning for drivers who already know the basics, focused on highway confidence and tight parking.",
+      "Five days of fine-tuning for drivers who already know the basics, focused on highway confidence and tight parking in Jodhpur traffic.",
     points: [
       "Already know basics?",
       "5 days of fine-tuning",
@@ -53,7 +53,7 @@ export const courses: Course[] = [
     price: 1500,
     unit: "service",
     description:
-      "Learner's licence and permanent licence support, including medical form, RTO slot booking and test preparation.",
+      "Learner's licence and permanent licence work in Jodhpur, including medical form, RTO slot booking and test preparation.",
     points: [
       "Learner's licence (LL)",
       "Permanent licence (DL)",
@@ -95,6 +95,21 @@ export const faqs: Faq[] = [
     question: "Is pickup and drop available?",
     answer:
       "Yes, doorstep pickup is available for learners in and around Jhalamand, Mandore and Pali Road areas. Share your location while enquiring and we will confirm.",
+  },
+  {
+    question: "Where can I find a driving school near me in Jodhpur?",
+    answer:
+      "Our school is at Jhalamand Circle on New Pali Road, a short drive from Mandore, Shastri Nagar, Basni and Pali Road. If you are searching for a driving school near you in north or east Jodhpur, this is usually the closest one — and we pick learners up from these areas.",
+  },
+  {
+    question: "What are the driving school fees in Jodhpur?",
+    answer:
+      "At Shiv Shakti the LMV car course is ₹4,500, two-wheeler training is ₹2,000, the refresher course is ₹2,500 and licence assistance is ₹1,500. Fees include training and pickup; government RTO test fees are paid separately at the RTO office. There is no registration charge and the trial class is free.",
+  },
+  {
+    question: "Do you teach scooty and bike riding for beginners?",
+    answer:
+      "Yes. Scooty, Activa and motorcycle training is part of the two-wheeler course — balance first on an empty ground, then road rules, braking and helmet safety, finishing with practice on Jodhpur roads before your RTO test.",
   },
 ];
 

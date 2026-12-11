@@ -16,7 +16,9 @@ export const site = {
     "Shiv Shakti Driving School, Jhalamand Circle, Jodhpur. Learn car and two-wheeler driving with owner Shiv Prakash Gaur and team. Dual-control cars, women trainers, doorstep pickup and complete RTO licence assistance. Book a free trial class.",
   /** Kept within 160 characters so search results are not truncated. */
   seoDescription:
-    "Learn car and two-wheeler driving in Jodhpur with 15+ years of experience, dual-control cars, women trainers and full RTO licence help.",
+    "Driving school in Jodhpur near Jhalamand Circle — car and two-wheeler training with dual-control cars, women trainers and full RTO licence help.",
+  /** Bump when the home page copy changes; used as <lastmod> in the sitemap. */
+  contentUpdated: "2026-12-11",
   phoneDisplay: "+91 98285 94160",
   phoneRaw: "+919828594160",
   whatsapp: "919828594160",

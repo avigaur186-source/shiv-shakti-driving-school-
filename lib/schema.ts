@@ -10,7 +10,9 @@ export function buildJsonLd() {
     "@id": businessId,
     name: site.name,
     alternateName: "Shiv Shakti Driving School Jodhpur",
+    slogan: site.tagline,
     description: site.description,
+    knowsLanguage: ["Hindi", "English"],
     url: site.url,
     telephone: site.phoneRaw,
     email: site.email,
@@ -32,10 +34,13 @@ export function buildJsonLd() {
       postalCode: site.address.postalCode,
       addressCountry: site.address.country,
     },
-    areaServed: site.areasServed.map((area) => ({
-      "@type": "Place",
-      name: `${area}, Jodhpur`,
-    })),
+    areaServed: [
+      { "@type": "City", name: "Jodhpur" },
+      { "@type": "AdministrativeArea", name: "Rajasthan" },
+      ...site.areasServed
+        .filter((area) => area !== "Jodhpur")
+        .map((area) => ({ "@type": "Place", name: `${area}, Jodhpur` })),
+    ],
     hasMap: site.mapLink,
     openingHoursSpecification: [
       {

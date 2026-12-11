@@ -10,16 +10,17 @@ export function Hero() {
       <div className="wrap hero__in">
         <div className="hero__copy reveal">
           <span className="pill">
-            <MapPin size={15} aria-hidden="true" /> Jhalamand Circle, Jodhpur
+            <MapPin size={15} aria-hidden="true" /> Driving school in Jodhpur ·
+            Jhalamand Circle
           </span>
           <h1>
-            Learn to drive with <em>confidence</em> — not fear.
+            Learn to drive with <em>confidence</em> in Jodhpur — not fear.
           </h1>
           <p className="lead">
-            Professional car &amp; two-wheeler training in Jodhpur, taught
-            personally by <strong>Shiv Prakash Gaur</strong> and his team.
-            Dual-control cars, patient trainers, flexible timings and complete
-            RTO licence help — from learner&apos;s licence to permanent.
+            Professional car &amp; two-wheeler training at our driving school in
+            Jodhpur, taught personally by <strong>Shiv Prakash Gaur</strong> and
+            his team. Dual-control cars, patient trainers, flexible timings and
+            complete RTO licence help — from learner&apos;s licence to permanent.
           </p>
 
           <div className="hero__cta">
