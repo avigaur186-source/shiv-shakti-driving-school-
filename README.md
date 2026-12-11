@@ -41,6 +41,8 @@ lib/
 ├─ legal.ts            → terms, privacy and refund policy content
 └─ schema.ts           → LocalBusiness / FAQ / WebSite structured data
 public/assets/         → hero, owner, poster images
+public/icons/          → PWA + maskable icons
+public/googlea3a20acab51ecfe3.html → Google Search Console verification
 legacy/                → original index.html, styles.css, script.js
 ```
 
@@ -131,8 +133,11 @@ both the page and the `FAQPage` schema, so they cannot drift apart.
   descriptions, canonicals and entries in `sitemap.xml`
 - Social sharing, 404 page marked `noindex`
 
-To finish SEO setup, add the site to **Google Search Console** (verify via DNS or
-HTML tag) and submit `/sitemap.xml`. The verification token has not been added.
+**Google Search Console:** ownership is verified with the HTML file method —
+`public/googlea3a20acab51ecfe3.html` is served at
+`/googlea3a20acab51ecfe3.html`. Keep that file in `public/` for as long as the
+property lists it; deleting it does not remove the existing verification but
+will block re-verification. After verifying, submit `/sitemap.xml`.
 
 ## Pages
 
