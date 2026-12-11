@@ -54,6 +54,50 @@ npm start        # serve the production build
 npm run typecheck
 ```
 
+## Deploy
+
+The site needs a **Node.js server** (Node ≥ 20.9), not static file hosting. Two
+reasons:
+
+- `proxy.ts` issues a per-request CSP nonce, so `app/layout.tsx` sets
+  `dynamic = "force-dynamic"` and every page is rendered on request.
+- The security headers in `next.config.ts` and the CSP in `proxy.ts` are sent by
+  the Next server; a plain static/CDN host would serve the HTML without them.
+
+Set the environment, build, then start:
+
+```bash
+# required — canonical URLs, Open Graph, robots.txt, sitemap and JSON-LD
+NEXT_PUBLIC_SITE_URL=https://www.shivshaktidrivingschool.in
+
+npm ci          # or npm install
+npm run build
+npm run start   # listens on $PORT, default 3000
+```
+
+Host settings:
+
+| Setting | Value |
+| --- | --- |
+| Build command | `npm ci && npm run build` |
+| Start command | `npm run start` (respects `PORT`) |
+| Node version | 20.9 or newer |
+| Environment | `NEXT_PUBLIC_SITE_URL=https://www.shivshaktidrivingschool.in` |
+
+`NEXT_PUBLIC_SITE_URL` must be present **at build time**: `robots.txt`,
+`sitemap.xml` and the manifest are generated during `npm run build`, while page
+metadata is read at request time. Keep it set at runtime too, and rebuild after
+changing it (no trailing slash).
+
+After the first deploy, check:
+
+- `/` returns 200 and its HTML contains a `Content-Security-Policy` header with
+  a nonce (load the page in a browser and confirm the styles and console are
+  clean — a blocked nonce shows up as CSP errors and an unstyled page)
+- `/robots.txt`, `/sitemap.xml`, `/manifest.webmanifest` return 200 and point at
+  the production domain
+- `/terms`, `/privacy`, `/refund-policy` return 200 and an unknown URL returns 404
+
 ## Update contact details
 
 Everything (phone, WhatsApp, email, address, hours, rating, map URL) lives in
