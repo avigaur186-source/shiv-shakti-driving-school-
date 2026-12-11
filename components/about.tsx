@@ -7,10 +7,10 @@ export function About() {
       <div className="wrap about">
         <div className="about__media reveal">
           <Image
-            src="/assets/owner.jpg"
-            alt="Shiv Prakash Gaur, owner and head trainer of Shiv Shakti Driving School, Jodhpur"
-            width={860}
-            height={1075}
+            src="/assets/a_cutout_isolated_png_image_on_a_transparent_check.png"
+            alt="Shiv Prakash Gaur, owner and head trainer of Shiv Shakti Driving School, standing beside the school's learner car in Jodhpur"
+            width={1536}
+            height={1024}
             sizes="(max-width: 900px) 100vw, 44vw"
           />
         </div>

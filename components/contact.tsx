@@ -22,6 +22,10 @@ export function Contact() {
             We are right at Jhalamand Circle — easy to reach from Mandore Road,
             Pali Road and Shastri Nagar.
           </p>
+          <p>
+            Learners come to us from Jhalamand, Mandore, Shastri Nagar and Pali
+            Road, and doorstep pickup is available in these areas.
+          </p>
         </header>
 
         <div className="contact">
@@ -101,14 +105,14 @@ export function Contact() {
         <figure className="poster reveal">
           <a
             className="poster__link"
-            href="/assets/source-poster.png"
-            download="Shiv-Shakti-Driving-School-Poster.png"
+            href="/assets/poster-full.jpg"
+            download="Shiv-Shakti-Driving-School-Poster.jpg"
           >
             <Image
-              src="/assets/poster.jpg"
-              alt="Shiv Shakti Driving School poster: Shiv Prakash Gaur beside the training car, with the courses, features and admission number written in Hindi"
-              width={1400}
-              height={933}
+              src="/assets/poster-full.jpg"
+              alt="Shiv Shakti Driving School poster: Shiv Prakash Gaur standing beside the training car, with the Hindi headline “seek to drive with confidence” and the four course highlights — experienced trainer, practical lessons, safe driving, licence help"
+              width={1536}
+              height={1024}
               quality={70}
               sizes="(max-width: 900px) 100vw, 880px"
             />
@@ -123,8 +127,8 @@ export function Contact() {
             <div className="poster__actions">
               <a
                 className="btn btn--dark btn--sm"
-                href="/assets/source-poster.png"
-                download="Shiv-Shakti-Driving-School-Poster.png"
+                href="/assets/poster-full.jpg"
+                download="Shiv-Shakti-Driving-School-Poster.jpg"
               >
                 <Download size={16} aria-hidden="true" />
                 Download poster
